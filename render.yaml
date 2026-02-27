@@ -1,0 +1,16 @@
+{
+  "name": "star-office-ui",
+  "description": "墨爪的像素办公室",
+  "repository": "https://github.com/ashu5032/star-office-ui",
+  "logo": "",
+  "keywords": ["flask", "pixel", "office", "ai"],
+  "env": {
+    "FLASK_ENV": {
+      "description": "Flask environment",
+      "value": "production"
+    }
+  },
+  "buildCommand": "pip install -r requirements.txt",
+  "startCommand": "gunicorn app:app",
+  "healthCheckPath": "/health"
+}

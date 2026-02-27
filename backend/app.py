@@ -7,7 +7,7 @@ import json
 import os
 
 # Paths
-ROOT_DIR = "/root/.openclaw/workspace/star-office-ui"
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FRONTEND_DIR = os.path.join(ROOT_DIR, "frontend")
 STATE_FILE = os.path.join(ROOT_DIR, "state.json")
 
@@ -111,4 +111,4 @@ if __name__ == "__main__":
     print("Listening on: http://0.0.0.0:18791")
     print("=" * 50)
     
-    app.run(host="0.0.0.0", port=18791, debug=False)
+    app.run(host="0.0.0.0", port=18792, debug=False)
