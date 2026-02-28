@@ -1,0 +1,12 @@
+{
+  "name": "star-office-ui",
+  "description": "墨爪的像素办公室",
+  "repository": "https://github.com/Jesse1992/star-office-ui",
+  "keywords": ["flask", "pixel", "office"],
+  "env": {
+    "FLASK_ENV": "production"
+  },
+  "buildCommand": "pip install -r requirements.txt",
+  "startCommand": "python app.py",
+  "healthCheckPath": "/health"
+}
