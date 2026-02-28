@@ -104,11 +104,12 @@ def health():
 
 
 if __name__ == "__main__":
+    port = int(os.environ.get("PORT", 18793))
     print("=" * 50)
     print("Star Office UI - Backend State Service")
     print("=" * 50)
     print(f"State file: {STATE_FILE}")
-    print("Listening on: http://0.0.0.0:18791")
+    print(f"Listening on: http://0.0.0.0:{port}")
     print("=" * 50)
     
-    app.run(host="0.0.0.0", port=18792, debug=False)
+    app.run(host="0.0.0.0", port=port, debug=False)
